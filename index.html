@@ -1,139 +1,132 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Family Force Australia</title>
+    <title>Family Force 家庭力量</title>
     <meta
       name="description"
-      content="Family Force Australia helps modern families grow stronger through parenting wisdom, real-life experience, and the power of AI."
+      content="Family Force 家庭力量，用真实家庭经验、AI 工具和澳洲资源，帮助现代家庭做更清晰的育儿、成长、健康和未来生活决策。"
     />
     <link rel="icon" href="assets/family-force-logo.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Family Force Australia home">
+      <a class="brand" href="#top" aria-label="Family Force home">
         <img src="assets/family-force-logo.png" alt="" />
         <span>
-          <strong>Family Force Australia</strong>
-          <small>家庭力量澳洲</small>
+          <strong data-i18n="brandTitle">Family Force</strong>
+          <small data-i18n="brandSub">家庭力量</small>
         </span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#china">China</a>
-        <a href="#australia">Australia</a>
-        <a href="#partner">Partner</a>
-        <a href="#contact">Contact</a>
+        <a href="#about" data-i18n="navAbout">关于</a>
+        <a href="#china" data-i18n="navChina">中国业务</a>
+        <a href="#australia" data-i18n="navAustralia">澳洲业务</a>
+        <a href="#partner" data-i18n="navPartner">合作</a>
+        <a href="#contact" data-i18n="navContact">联系</a>
+        <div class="language-switch" aria-label="Language">
+          <button class="active" type="button" data-lang="zh">中文</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
       </nav>
     </header>
 
     <main id="top">
       <section class="hero simple-hero">
         <div class="hero-copy">
-          <p class="eyebrow">FAMILY FORCE AUSTRALIA</p>
-          <h1>Stronger Families. Brighter Futures.</h1>
-          <p class="hero-lead">
-            A family AI and embodied intelligence platform, starting from trusted
-            baby formula decisions in China and future robot experience services in Australia.
+          <p class="eyebrow" data-i18n="heroEyebrow">FAMILY FORCE｜家庭力量</p>
+          <h1 data-i18n="heroTitle">让家庭更有力量，让未来更明亮。</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Family Force 是一个面向现代家庭的 AI 与未来生活服务平台，从中国家庭的奶粉选择和 AI 学习成长开始，延伸到澳洲具身智能机器人体验中心。
           </p>
-          <p class="chinese-line">
-            Family Force Australia｜家庭力量澳洲<br />
-            中国业务从宝宝奶粉选择和 AI 学习辅助家庭成长切入；澳洲业务聚焦具身智能机器人体验中心。
+          <p class="chinese-line" data-i18n="heroLine">
+            我们用真实育儿经验、十五年以上客户信任、AI 工具和澳洲本地资源，帮助家庭把重要决定想清楚、选明白、走稳一点。
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="mailto:evayang911@gmail.com">Contact Eva</a>
-            <a class="button secondary" href="https://www.familyforce.com.au">www.familyforce.com.au</a>
+            <a class="button primary" href="mailto:evayang911@gmail.com" data-i18n="heroCta">联系辉姐 Eva</a>
+            <a class="button secondary" href="#china" data-i18n="heroSecondary">查看业务方向</a>
           </div>
         </div>
         <div class="hero-panel compact-panel">
           <div class="panel-mark">
-            <img src="assets/family-force-logo.png" alt="Family Force Australia logo" />
+            <img src="assets/family-force-logo.png" alt="Family Force logo" />
           </div>
-          <p class="panel-title">Two markets. One mission: stronger families through AI and trusted experience.</p>
+          <p class="panel-title" data-i18n="panelTitle">两个市场，一个使命：用 AI 和可信经验，让家庭更有力量。</p>
           <ul>
-            <li>China: baby formula choice and family growth AI learning</li>
-            <li>Australia: embodied AI robot experience centre</li>
-            <li>Founder-led trust, content, community and partnerships</li>
+            <li data-i18n="panelItem1">中国：宝宝奶粉选择 + AI 辅助家庭成长</li>
+            <li data-i18n="panelItem2">澳洲：具身智能机器人体验中心</li>
+            <li data-i18n="panelItem3">创始人 IP、真实信任、内容社区和品牌合作</li>
           </ul>
         </div>
       </section>
 
       <section id="about" class="section intro">
         <div>
-          <p class="eyebrow">About Family Force</p>
-          <h2>Hi, I’m Eva.</h2>
+          <p class="eyebrow" data-i18n="aboutEyebrow">关于 Family Force</p>
+          <h2 data-i18n="aboutTitle">创始人：辉姐 Eva</h2>
         </div>
         <div>
-          <p>
-            I’m Eva Yang, also known as Hui Jie. I’m a mother of two, a Melbourne-based
-            entrepreneur, and the founder of Family Force Australia.
+          <p data-i18n="aboutP1">
+            我是辉姐 Eva，两个孩子的妈妈，定居澳洲墨尔本，也是 Family Force 的创始人。
           </p>
-          <p>
-            After 15-16 years supporting families through Australian baby formula,
-            parenting questions, and high-trust family decisions, I created Family
-            Force to explore how families can grow stronger in the age of AI.
+          <p data-i18n="aboutP2">
+            过去十五六年，我长期服务中国家庭选择澳洲宝宝奶粉，积累了大量年轻父母的真实问题、信任关系和家庭消费决策经验。
           </p>
-          <p>
-            We believe families don’t need to be perfect. They need support, wisdom,
-            tools, connection, and clearer ways to make decisions together.
+          <p data-i18n="aboutP3">
+            我做 Family Force，不只是为了卖产品，而是希望把真实经验、AI 工具、澳洲资源和未来科技结合起来，帮助更多家庭在育儿、成长、健康和大额决策上少走弯路。
           </p>
         </div>
       </section>
 
       <section class="section metrics" aria-label="Founder traction">
         <article>
-          <strong>15-16 years</strong>
-          <span>Australian baby formula and family trust experience</span>
+          <strong data-i18n="metric1">15-16 年</strong>
+          <span data-i18n="metric1Text">澳洲奶粉与家庭信任服务经验</span>
         </article>
         <article>
-          <strong>10,000+</strong>
-          <span>WeChat mini-program family users in the first private-domain stage</span>
+          <strong data-i18n="metric2">10,000+</strong>
+          <span data-i18n="metric2Text">微信小程序私域家庭用户</span>
         </article>
         <article>
-          <strong>180,000+</strong>
-          <span>Combined followers across Taobao, Douyin, and Xiaohongshu</span>
+          <strong data-i18n="metric3">180,000+</strong>
+          <span data-i18n="metric3Text">淘宝、抖音、小红书等平台累计粉丝基础</span>
         </article>
       </section>
 
       <section id="china" class="section product">
         <div class="section-heading">
-          <p class="eyebrow">China Business</p>
-          <h2>Starting from trusted family decisions.</h2>
+          <p class="eyebrow" data-i18n="chinaEyebrow">中国业务</p>
+          <h2 data-i18n="chinaTitle">从家庭最信任的选择开始。</h2>
         </div>
         <div class="product-grid">
           <article>
             <span>1</span>
-            <h3>Baby Formula Choice</h3>
-            <p>
-              Helping Chinese-speaking parents compare Australian baby formula
-              options through clearer questions, family context, and transparent
-              decision notes.
+            <h3 data-i18n="chinaCard1Title">宝宝奶粉选择</h3>
+            <p data-i18n="chinaCard1Text">
+              帮助中国家庭更清楚地比较澳洲奶粉，结合宝宝年龄、体质、消化、长肉、预算和家庭偏好，形成更透明的选择建议。
             </p>
           </article>
           <article>
             <span>2</span>
-            <h3>AI Learning Support</h3>
-            <p>
-              Teaching parents to use AI tools for parenting, learning, family
-              communication, household planning, and personal growth.
+            <h3 data-i18n="chinaCard2Title">AI 学习辅助家庭成长</h3>
+            <p data-i18n="chinaCard2Text">
+              教年轻父母使用 AI 工具，辅助亲子沟通、学习规划、家庭记录、个人成长和日常决策。
             </p>
           </article>
           <article>
             <span>3</span>
-            <h3>Family Growth</h3>
-            <p>
-              Building practical content, consultation workflows, and AI-assisted
-              reports for education, nutrition, wellness, and major household decisions.
+            <h3 data-i18n="chinaCard3Title">家庭成长智能体</h3>
+            <p data-i18n="chinaCard3Text">
+              逐步沉淀奶粉、营养、教育、健康、买房租房等家庭场景的咨询流程，形成 AI 辅助报告和家庭决策助手。
             </p>
           </article>
           <article>
             <span>4</span>
-            <h3>Community Commerce</h3>
-            <p>
-              Using existing trust in Australian formula and wellness supply to
-              create responsible product education, group buying, and brand partnerships.
+            <h3 data-i18n="chinaCard4Title">可信社区与品牌合作</h3>
+            <p data-i18n="chinaCard4Text">
+              基于长期奶粉信任关系，连接澳洲奶粉、保健品、健康产品和内容教育，做负责任的产品选择与团购合作。
             </p>
           </article>
         </div>
@@ -141,32 +134,29 @@
 
       <section id="australia" class="section product alt-product">
         <div class="section-heading">
-          <p class="eyebrow">Australia Business</p>
-          <h2>An embodied AI robot experience centre.</h2>
+          <p class="eyebrow" data-i18n="auEyebrow">澳洲业务</p>
+          <h2 data-i18n="auTitle">具身智能机器人体验中心。</h2>
         </div>
         <div class="product-grid three">
           <article>
             <span>1</span>
-            <h3>Robot Experience</h3>
-            <p>
-              A Melbourne-first experience space where families, seniors, carers,
-              and service providers can see and try embodied AI products in person.
+            <h3 data-i18n="auCard1Title">机器人体验</h3>
+            <p data-i18n="auCard1Text">
+              在墨尔本探索具身智能机器人体验空间，让家庭、中老年人、护理人员和服务机构可以真实看见、试用和理解未来科技。
             </p>
           </article>
           <article>
             <span>2</span>
-            <h3>Ageing and Care</h3>
-            <p>
-              Exploring practical robots, assistive devices, exoskeletons, rehab
-              tools, and home support technology for ageing families and NDIS-related needs.
+            <h3 data-i18n="auCard2Title">养老与照护科技</h3>
+            <p data-i18n="auCard2Text">
+              关注家用机器人、辅助设备、外骨骼、康复工具和适老科技，为中老年家庭和 NDIS 相关需求做本地化探索。
             </p>
           </article>
           <article>
             <span>3</span>
-            <h3>Local Deployment</h3>
-            <p>
-              Building Australia-based demonstration, education, installation,
-              after-sales support, and partner channels across Melbourne and Sydney.
+            <h3 data-i18n="auCard3Title">本地落地服务</h3>
+            <p data-i18n="auCard3Text">
+              未来在墨尔本和悉尼建立展示、教育、安装、售后和渠道合作能力，帮助海外智能硬件真正进入澳洲家庭和服务场景。
             </p>
           </article>
         </div>
@@ -174,36 +164,30 @@
 
       <section id="partner" class="section intro">
         <div>
-          <p class="eyebrow">For Partners</p>
-          <h2>Australian wellness brands, AI builders, and investors.</h2>
+          <p class="eyebrow" data-i18n="partnerEyebrow">合作伙伴</p>
+          <h2 data-i18n="partnerTitle">寻找澳洲品牌、AI 技术伙伴和投资人。</h2>
         </div>
         <div>
-          <p>
-            Family Force is looking for partners who care about trusted family
-            education, responsible AI, and practical support for modern households.
+          <p data-i18n="partnerP1">
+            Family Force 希望连接真正重视家庭信任、负责任 AI、长期内容教育和真实落地服务的合作伙伴。
           </p>
-          <p>
-            We are especially interested in speaking with Australian supplement,
-            nutrition, wellness, health-tech, assistive technology, and AI product teams
-            who want to reach Chinese-speaking family consumers through trust, content,
-            and long-term community building.
+          <p data-i18n="partnerP2">
+            我们尤其希望与澳洲奶粉、营养、保健品、健康科技、辅助科技、机器人和 AI 产品团队合作，一起服务中文家庭和澳洲本地家庭。
           </p>
-          <p>
-            Current collaboration directions include brand partnerships, strategic
-            investment, AI product pilots, content education, community testing, and
-            founder-led family wellness campaigns.
+          <p data-i18n="partnerP3">
+            当前合作方向包括品牌合作、战略投资、AI 产品试点、内容教育、用户测试、机器人体验中心和家庭健康成长项目。
           </p>
         </div>
       </section>
 
       <section id="contact" class="section contact">
         <div>
-          <p class="eyebrow">Contact Us</p>
-          <h2>Want to follow our journey or work with us?</h2>
-          <p>
-            Website: www.familyforce.com.au<br />
-            Founder: Eva Yang / Hui Jie<br />
-            Location: Melbourne, Australia
+          <p class="eyebrow" data-i18n="contactEyebrow">联系我们</p>
+          <h2 data-i18n="contactTitle">想了解 Family Force 或一起合作？</h2>
+          <p data-i18n="contactInfo">
+            网站：www.familyforce.com.au<br />
+            创始人：辉姐 Eva<br />
+            地点：澳洲墨尔本
           </p>
         </div>
         <div class="contact-actions">
@@ -214,9 +198,109 @@
     </main>
 
     <footer class="site-footer">
-      <span>Family Force Australia</span>
-      <span>Melbourne, Australia</span>
+      <span data-i18n="footerBrand">Family Force｜家庭力量</span>
+      <span data-i18n="footerLocation">Melbourne, Australia</span>
       <span>www.familyforce.com.au</span>
     </footer>
+
+    <script>
+      const translations = {
+        en: {
+          brandTitle: "Family Force",
+          brandSub: "Family Strength",
+          navAbout: "About",
+          navChina: "China",
+          navAustralia: "Australia",
+          navPartner: "Partner",
+          navContact: "Contact",
+          heroEyebrow: "FAMILY FORCE",
+          heroTitle: "Stronger Families. Brighter Futures.",
+          heroLead:
+            "Family Force is a family AI and future-living platform, starting with trusted baby formula decisions and AI learning support for Chinese families, then expanding into embodied AI robot experiences in Australia.",
+          heroLine:
+            "We combine real parenting experience, long-term customer trust, AI tools, and Australian local resources to help families make clearer decisions.",
+          heroCta: "Contact Eva",
+          heroSecondary: "Explore Our Focus",
+          panelTitle: "Two markets. One mission: stronger families through AI and trusted experience.",
+          panelItem1: "China: baby formula choice and family growth AI learning",
+          panelItem2: "Australia: embodied AI robot experience centre",
+          panelItem3: "Founder-led trust, content, community and partnerships",
+          aboutEyebrow: "About Family Force",
+          aboutTitle: "Founder: Hui Jie Eva",
+          aboutP1:
+            "I am Hui Jie Eva, a mother of two, a Melbourne-based entrepreneur, and the founder of Family Force.",
+          aboutP2:
+            "For 15-16 years, I have supported Chinese families in choosing Australian baby formula, building deep trust and real insight into young parents' family decisions.",
+          aboutP3:
+            "Family Force is not only about products. It is about combining real-life experience, AI tools, Australian resources, and future technology to help families make better decisions.",
+          metric1: "15-16 years",
+          metric1Text: "Australian formula and family trust experience",
+          metric2: "10,000+",
+          metric2Text: "WeChat mini-program private-domain family users",
+          metric3: "180,000+",
+          metric3Text: "Combined followers across Taobao, Douyin, and Xiaohongshu",
+          chinaEyebrow: "China Business",
+          chinaTitle: "Starting from the most trusted family choices.",
+          chinaCard1Title: "Baby Formula Choice",
+          chinaCard1Text:
+            "Helping families compare Australian baby formula with clearer questions around age, digestion, growth, budget, and family context.",
+          chinaCard2Title: "AI Learning Support",
+          chinaCard2Text:
+            "Teaching parents to use AI tools for parenting, learning, communication, planning, and personal growth.",
+          chinaCard3Title: "Family Growth Agents",
+          chinaCard3Text:
+            "Building AI-assisted reports and decision workflows for nutrition, education, wellness, housing, and major family decisions.",
+          chinaCard4Title: "Trusted Community Commerce",
+          chinaCard4Text:
+            "Connecting Australian formula, wellness products, and health education through responsible product guidance and community trust.",
+          auEyebrow: "Australia Business",
+          auTitle: "An embodied AI robot experience centre.",
+          auCard1Title: "Robot Experience",
+          auCard1Text:
+            "Exploring a Melbourne-based experience space where families, seniors, carers, and service providers can see and try embodied AI products.",
+          auCard2Title: "Ageing and Care Tech",
+          auCard2Text:
+            "Focusing on home robots, assistive devices, exoskeletons, rehab tools, and ageing-friendly technology for Australian families and NDIS-related needs.",
+          auCard3Title: "Local Deployment",
+          auCard3Text:
+            "Building demonstration, education, installation, after-sales support, and partner channels across Melbourne and Sydney.",
+          partnerEyebrow: "Partners",
+          partnerTitle: "For Australian brands, AI builders, and investors.",
+          partnerP1:
+            "Family Force is looking for partners who care about family trust, responsible AI, long-term education, and practical service delivery.",
+          partnerP2:
+            "We are especially interested in Australian formula, nutrition, wellness, health-tech, assistive technology, robotics, and AI product partners.",
+          partnerP3:
+            "Collaboration directions include brand partnerships, strategic investment, AI pilots, content education, user testing, robot experience centres, and family wellness projects.",
+          contactEyebrow: "Contact",
+          contactTitle: "Want to follow our journey or work with us?",
+          contactInfo:
+            "Website: www.familyforce.com.au<br />Founder: Hui Jie Eva<br />Location: Melbourne, Australia",
+          footerBrand: "Family Force",
+          footerLocation: "Melbourne, Australia"
+        },
+        zh: {}
+      };
+
+      const originalZh = {};
+      document.querySelectorAll("[data-i18n]").forEach((element) => {
+        originalZh[element.dataset.i18n] = element.innerHTML;
+      });
+      translations.zh = originalZh;
+
+      document.querySelectorAll("[data-lang]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const lang = button.dataset.lang;
+          document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+          document.querySelectorAll("[data-lang]").forEach((item) => {
+            item.classList.toggle("active", item.dataset.lang === lang);
+          });
+          document.querySelectorAll("[data-i18n]").forEach((element) => {
+            const value = translations[lang][element.dataset.i18n];
+            if (value) element.innerHTML = value;
+          });
+        });
+      });
+    </script>
   </body>
 </html>
